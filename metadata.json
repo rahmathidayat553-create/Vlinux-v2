@@ -1,0 +1,6 @@
+{
+  "name": "Vlinux — Simulator Server Linux & AI Tutor",
+  "description": "Simulator server Linux berbasis web untuk siswa SMK jurusan TKJ/ASJ dengan terminal virtual, validasi layanan realistis, dan AI tutor Sokratik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
